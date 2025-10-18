@@ -29,7 +29,6 @@ toggler.addEventListener('click', () => {
         nextBtn.addEventListener('click', nextSlide);
         prevBtn.addEventListener('click', prevSlide);
 
-        // Touch/Swipe support for mobile
         let touchStartX = 0;
         let touchEndX = 0;
 
